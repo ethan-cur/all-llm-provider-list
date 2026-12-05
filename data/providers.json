@@ -12425,5 +12425,27 @@
     "env_variable": "IMPACT_API_KEY",
     "openai_compatible": true,
     "notes": "Commercial multi-model gateway: one key and one balance for GPT, Claude, Gemini, Grok and other models. Same base URL also serves Anthropic Messages and Gemini formats. Pay per token; top-up by card, SBP or crypto. Docs: https://impact-relay.com/docs/quickstart ; models and prices: https://impact-relay.com/models"
+  },
+  {
+    "id": 723,
+    "name": "Brocoding",
+    "slug": "brocoding",
+    "aliases": [
+      "brocod"
+    ],
+    "category": "Gateway",
+    "website": "https://brocod.ing",
+    "api_base_url": "https://brocod.ing/v1",
+    "popular_models": [
+      "claude-opus-5.5",
+      "claude-sonnet-5.5",
+      "gpt-6.2-astra",
+      "gemini-4-hydrogen",
+      "deepseek-v4.1",
+      "grok-4.7"
+    ],
+    "env_variable": "BROCODING_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible multi-model gateway with pay-per-token pricing; model list and prices at https://brocod.ing/models, docs https://brocod.ing/docs"
   }
 ]

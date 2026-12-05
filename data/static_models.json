@@ -9808,6 +9808,30 @@
       "grok-4.7",
       "gpt-6.2-astra",
       "auto"
+    ],
+    "brocoding": [
+      "claude-fable-5.2",
+      "claude-haiku-5.5",
+      "claude-opus-5.5",
+      "claude-sonnet-5.5",
+      "deepseek-v4.1",
+      "deepseek-v4.1-flash",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen",
+      "gemini-4-neon",
+      "glm-5.3",
+      "glm-5.3-flash",
+      "glm-5.3-flashx",
+      "gpt-6-astra",
+      "gpt-6-luna",
+      "gpt-6.1-sol",
+      "gpt-6.1-terra",
+      "gpt-6.2-astra",
+      "gpt-6.2-sol",
+      "grok-4.7",
+      "kimi-k3.1-pro",
+      "mimo-2.6-flash",
+      "mimo-2.6-pro"
     ]
   }
 }
