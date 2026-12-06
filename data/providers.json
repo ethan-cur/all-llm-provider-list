@@ -12511,5 +12511,26 @@
     "env_variable": "GIKY_API_KEY",
     "openai_compatible": false,
     "notes": "Asynchronous image and video generation via POST /v1/tasks and GET /v1/tasks/{id}. Server-side bearer key and metered prepaid credits for generation. The keyless /api/catalog endpoint is documented for model discovery. Official contract: https://gikyapi.com/openapi.json"
+  },
+  {
+    "id": 727,
+    "name": "MartLLM",
+    "slug": "martllm",
+    "aliases": [
+      "uberllm"
+    ],
+    "category": "Gateway",
+    "website": "https://martllm.com",
+    "api_base_url": "https://api.martllm.com/v1",
+    "popular_models": [
+      "z-ai/glm-5.3",
+      "deepseek/deepseek-v4-pro",
+      "moonshotai/kimi-k2.6",
+      "anthropic/claude-haiku-4.5",
+      "google/gemini-3-flash"
+    ],
+    "env_variable": "MARTLLM_API_KEY",
+    "openai_compatible": true,
+    "notes": "One OpenAI- and Anthropic-compatible key (also /v1/messages) for text, image, video, music and speech models; prepaid, formerly UberLLM"
   }
 ]
