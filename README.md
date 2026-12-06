@@ -1,6 +1,6 @@
 # All AI providers
 
-**725 providers** · 8,802 model IDs · API URLs, env vars, and model names in one place.
+**726 providers** · 8,805 model IDs · API URLs, env vars, and model names in one place.
 
 Always confirm endpoints against official docs. To add or correct a provider, see [docs/contributing.md](docs/contributing.md). Updated 2026-12-06.
 
@@ -415,13 +415,13 @@ print(client.chat.completions.create(
 | [Public endpoints](#public-endpoints) | 10 |
 | [Search APIs](#search-apis) | 23 |
 | [Audio](#audio) | 25 |
-| [Image and video](#image-and-video) | 39 |
+| [Image and video](#image-and-video) | 40 |
 | [Cloud agents](#cloud-agents) | 3 |
 | [Embeddings](#embeddings) | 6 |
 | [Specialized](#specialized) | 31 |
 | [Local and self-hosted](#local-and-self-hosted) | 43 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **725** |
+| **Total** | **726** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -1102,6 +1102,7 @@ Image and video generation APIs.
 | [TwelveLabs](https://www.twelvelabs.io) | `https://api.twelvelabs.io/v1.3` | marengo3.0, pegasus1.6 | `TWELVELABS_API_KEY` |
 | [Vidu](https://www.vidu.com) | `https://api.vidu.com/ent/v2` | viduq2, viduq1 | `VIDU_API_KEY` |
 | [WaveSpeedAI](https://wavespeed.ai) | `https://api.wavespeed.ai/api/v3` | wavespeed-ai/z-image/turbo, minimax/speech-2.6-hd | `WAVESPEED_API_KEY` |
+| [Giky API](https://gikyapi.com/) | `https://gikyapi.com` | seedance-2-5, wan-3-0, qwen-image | `GIKY_API_KEY` |
 
 ## Cloud agents
 

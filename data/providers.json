@@ -12492,5 +12492,24 @@
     "env_variable": "NOTHOLY_API_KEY",
     "openai_compatible": true,
     "notes": "Abliterated models for offensive security work (pentest, bug bounty, reverse engineering, malware analysis). OpenAI-compatible Chat Completions at /v1 and Anthropic Messages at /v1/messages, same key. All models list 1M context, tool calling and reasoning. Public model list without a key: https://api.notholy.com/v1/models. Prepaid credits. Docs: https://docs.notholy.com"
+  },
+  {
+    "id": 726,
+    "name": "Giky API",
+    "slug": "gikyapi",
+    "aliases": [
+      "giky-api"
+    ],
+    "category": "Image / Video",
+    "website": "https://gikyapi.com/",
+    "api_base_url": "https://gikyapi.com",
+    "popular_models": [
+      "seedance-2-5",
+      "wan-3-0",
+      "qwen-image"
+    ],
+    "env_variable": "GIKY_API_KEY",
+    "openai_compatible": false,
+    "notes": "Asynchronous image and video generation via POST /v1/tasks and GET /v1/tasks/{id}. Server-side bearer key and metered prepaid credits for generation. The keyless /api/catalog endpoint is documented for model discovery. Official contract: https://gikyapi.com/openapi.json"
   }
 ]
