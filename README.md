@@ -1,6 +1,6 @@
 # All AI providers
 
-**727 providers** · 9,077 model IDs · API URLs, env vars, and model names in one place.
+**728 providers** · 9,078 model IDs · API URLs, env vars, and model names in one place.
 
 Always confirm endpoints against official docs. To add or correct a provider, see [docs/contributing.md](docs/contributing.md). Updated 2026-12-06.
 
@@ -409,7 +409,7 @@ print(client.chat.completions.create(
 | [Frontier labs](#frontier-labs) | 82 |
 | [Inference platforms](#inference-platforms) | 108 |
 | [Cloud and enterprise](#cloud-and-enterprise) | 61 |
-| [Gateways and routers](#gateways-and-routers) | 211 |
+| [Gateways and routers](#gateways-and-routers) | 212 |
 | [Aggregators](#aggregators) | 28 |
 | [OAuth and IDE](#oauth-and-ide) | 22 |
 | [Public endpoints](#public-endpoints) | 10 |
@@ -421,7 +421,7 @@ print(client.chat.completions.create(
 | [Specialized](#specialized) | 31 |
 | [Local and self-hosted](#local-and-self-hosted) | 43 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **727** |
+| **Total** | **728** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -914,6 +914,7 @@ One key, many upstream providers.
 | [Brocoding](https://brocod.ing) | `https://brocod.ing/v1` | claude-opus-5.5, claude-sonnet-5.5, gpt-6.2-astra | `BROCODING_API_KEY` |
 | [ThruAPI](https://thruapi.com) | `https://thruapi.com/v1` | deepseek-v4.1-flash, glm-5.3, kimi-k3.1-pro | `THRUAPI_API_KEY` |
 | [MartLLM](https://martllm.com) | `https://api.martllm.com/v1` | z-ai/glm-5.3, deepseek/deepseek-v4-pro, moonshotai/kimi-k2.6 | `MARTLLM_API_KEY` |
+| [WAMO 万模汇](https://aiwmh.com/) | `https://aiwmh.com/v1` | gpt-4o-mini | `WAMO_API_KEY` |
 
 ## Aggregators
 
