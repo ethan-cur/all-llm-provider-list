@@ -1,8 +1,8 @@
 # All AI providers
 
-**724 providers** · 8,797 model IDs · API URLs, env vars, and model names in one place.
+**725 providers** · 8,802 model IDs · API URLs, env vars, and model names in one place.
 
-Always confirm endpoints against official docs. To add or correct a provider, see [docs/contributing.md](docs/contributing.md). Updated 2026-12-05.
+Always confirm endpoints against official docs. To add or correct a provider, see [docs/contributing.md](docs/contributing.md). Updated 2026-12-06.
 
 **New:** use this catalog from any AI agent with the [MCP server](#mcp-server): `npx -y all-ai-provider-list-mcp`.
 
@@ -407,7 +407,7 @@ print(client.chat.completions.create(
 | Category | Count |
 |----------|-------|
 | [Frontier labs](#frontier-labs) | 82 |
-| [Inference platforms](#inference-platforms) | 107 |
+| [Inference platforms](#inference-platforms) | 108 |
 | [Cloud and enterprise](#cloud-and-enterprise) | 61 |
 | [Gateways and routers](#gateways-and-routers) | 210 |
 | [Aggregators](#aggregators) | 28 |
@@ -421,7 +421,7 @@ print(client.chat.completions.create(
 | [Specialized](#specialized) | 31 |
 | [Local and self-hosted](#local-and-self-hosted) | 43 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **724** |
+| **Total** | **725** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -627,6 +627,7 @@ Hosted open-weight models — usually cheaper and faster.
 | [Wally](https://runanywhere.ai) | `https://inference.runanywhere.ai/v1` | minimax-m3, glm-5.3-fast, deepseek-v4.1-flash | `WALLY_API_KEY` |
 | [Watt Cloud](https://watt-cloud.com) | `https://api.watt-cloud.com/v1` | GLM-5.3, DeepSeek-V4.1-Flash-1017, GLM-5.1 | `WATT_API_KEY` |
 | [ZeroGPU](https://zerogpu.ai) | `https://api.zerogpu.ai/v1` | gpt-4.1-mini, qwen3-30b-a3b-fp8, llama-3.1-8b-instruct-fast | `ZEROGPU_API_KEY` |
+| [NotHoly](https://notholy.com) | `https://api.notholy.com/v1` | notholy-wisp, notholy-specter, notholy-pulse | `NOTHOLY_API_KEY` |
 
 ## Cloud and enterprise
 

@@ -9832,6 +9832,13 @@
       "kimi-k3.1-pro",
       "mimo-2.6-flash",
       "mimo-2.6-pro"
+    ],
+    "notholy": [
+      "notholy-specter",
+      "notholy-pulse",
+      "notholy-vector",
+      "notholy-wisp",
+      "notholy-wraith"
     ]
   }
 }

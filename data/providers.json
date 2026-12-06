@@ -12471,5 +12471,26 @@
     "env_variable": "THRUAPI_API_KEY",
     "openai_compatible": true,
     "notes": "Pay-as-you-go OpenAI-compatible gateway focused on DeepSeek, GLM, Kimi, Qwen and MiniMax, with GPT, Claude and Gemini on the same endpoint. Public model catalog and pricing."
+  },
+  {
+    "id": 725,
+    "name": "NotHoly",
+    "slug": "notholy",
+    "aliases": [
+      "not-holy"
+    ],
+    "category": "IaaS",
+    "website": "https://notholy.com",
+    "api_base_url": "https://api.notholy.com/v1",
+    "popular_models": [
+      "notholy-wisp",
+      "notholy-specter",
+      "notholy-pulse",
+      "notholy-vector",
+      "notholy-wraith"
+    ],
+    "env_variable": "NOTHOLY_API_KEY",
+    "openai_compatible": true,
+    "notes": "Abliterated models for offensive security work (pentest, bug bounty, reverse engineering, malware analysis). OpenAI-compatible Chat Completions at /v1 and Anthropic Messages at /v1/messages, same key. All models list 1M context, tool calling and reasoning. Public model list without a key: https://api.notholy.com/v1/models. Prepaid credits. Docs: https://docs.notholy.com"
   }
 ]
